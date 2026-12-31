@@ -381,8 +381,8 @@ max-width: none;
 min-height: 100vh;
 margin: 0;
 background-image:linear-gradient( rgba(0, 0, 0, 0.80) , rgba(0, 0, 0, 0.5)),url(../images/chefs/chef-01.jpg);
-background-position: 2% 10%;
-
+background-position: right;
+background-size: cover;
 background-repeat: no-repeat;
 background-attachment: fixed;
 }
