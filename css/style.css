@@ -326,6 +326,7 @@ gap: 26px;
 
 
  .contact{
+     min-height: calc(100vh - 40px);
     padding: 70px;
     text-align: center;
 
