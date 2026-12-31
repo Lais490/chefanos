@@ -381,7 +381,7 @@ max-width: none;
 min-height: 100vh;
 margin: 0;
 background-image:linear-gradient( rgba(0, 0, 0, 0.80) , rgba(0, 0, 0, 0.5)),url(../images/chefs/chef-01.jpg);
-background-position: right;
+background-position: right top;
 background-size: cover;
 background-repeat: no-repeat;
 background-attachment: fixed;
@@ -405,6 +405,7 @@ letter-spacing: -1px;}
 .about p {line-height: 1.8;
 text-align: justify;
 opacity: 0.9;
+          font-size: 18px;
 }
 
 .logo_footer{
